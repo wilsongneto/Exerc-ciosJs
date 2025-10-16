@@ -63,3 +63,19 @@ for(let i = 0; i < nomes.length; i++) {
 }
 // nomes.push('Pedro');
 // console.log(nomes)
+
+// const titulo = document.getElementById('titulo');
+
+// if(titulo) {
+//     titulo.textContent = 'Lista de terefas';
+// }
+
+// const titulo = document.getElementById('titulo').innerText = "Lista de Tarefas";
+
+// const cor = document.querySelector('#sobre p').style.color="blue";
+
+const cor = document.querySelector('#sobre').style.font="Arial";
+
+// if(cor) {
+//     cor.style.color="blue";
+// }
